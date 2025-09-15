@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".VisualizacaoImagens"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+
+    <TextView
+        android:id="@+id/minhasimagens"
+        android:layout_width="wrap_content"
+        android:layout_height="35dp"
+        android:text="Minhas Imagens"
+        android:textSize="24dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:src="@drawable/imagem1"
+        android:scaleType="centerCrop"
+        android:background="@drawable/imageborda"
+        android:layout_marginBottom="35dp"
+        app:cornerRadius="20dp"
+        />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        app:srcCompat="@drawable/imagem2"
+        android:background="@drawable/imageborda"/>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/purple"/>
+</LinearLayout>
