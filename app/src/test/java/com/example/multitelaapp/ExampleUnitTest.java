@@ -5,9 +5,8 @@ import org.junit.Test;
 import static org.junit.Assert.*;
 
 /**
- * Example local unit test, which will execute on the development machine (host).
- *
- * @see <a href="http://d.android.com/tools/testing">Testing documentation</a>
+ * teste simples que roda no computador mesmo.
+ * deixei aqui para conferir se os testes estao funcionando.
  */
 public class ExampleUnitTest {
     @Test

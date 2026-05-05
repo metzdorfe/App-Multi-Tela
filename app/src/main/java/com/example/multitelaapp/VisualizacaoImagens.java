@@ -20,10 +20,10 @@ public class VisualizacaoImagens extends AppCompatActivity {
         buttonVoltar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                // Volta para a MainActivity
+                // aqui volto para a tela inicial
                 Intent intent = new Intent(VisualizacaoImagens.this, MainActivity.class);
                 startActivity(intent);
-                finish(); // opcional, fecha a tela atual para não empilhar
+                finish(); // fecho essa tela para nao ficar uma em cima da outra
             }
         });
     }

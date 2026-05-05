@@ -1,7 +1,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- tema principal do aplicativo -->
     <style name="Base.Theme.MultiTelaApp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
+        <!-- aqui da para mudar as cores do tema claro depois -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
